@@ -268,10 +268,9 @@ DeskClock is open source under the [GNU GPL 3.0](LICENSE) (GPL-3.0-only), with a
 - You may use, study, change and share it, also in modified form, as long as your version stays under the same
   licence and comes with its source code.
 - **Keep the credit.** Every copy and modified version must keep `DeskClock by apieceofrocket` and the link to
-  this repository: in `NOTICE.md`, in the source file headers, and on the page or in the description where you
-  share it. You can add your own name for your changes, but you can't remove the original credit or present the
-  work as yours.
-- If you show it in a video, please put the credit and the link in the description.
+  this repository: in `NOTICE.md`, in the source file headers and in the README that comes with it. You can add
+  your own name for your changes, but you can't remove the original credit or present the work as yours.
+- When you share it on a page or show it in a video, please put the credit and the link in the description too.
 
 It is provided free of charge, as is, without any warranty. Third-party parts (ESP-IDF, NimBLE, FreeRTOS,
 Noto Sans KR, esptool) keep their own licences: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

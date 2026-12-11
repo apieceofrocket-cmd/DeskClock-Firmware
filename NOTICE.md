@@ -25,8 +25,7 @@ These terms apply to this work and to every copy, modified version and work base
    `https://github.com/apieceofrocket-cmd/DeskClock-Firmware`, unchanged and legible:
    1. in this NOTICE file, which must be distributed with every copy;
    2. in the copyright header at the top of every source file that has one;
-   3. in the README, release notes or download page of every copy or modified version you distribute,
-      including a re-hosted download linked from a video description, a blog post or a shop listing;
+   3. in the README or other documentation that comes with every copy or modified version you distribute;
    4. in the Appropriate Legal Notices of the program wherever the program displays them
       (for example a credits, about or start-up screen of the clock or the app).
 2. **Don't claim the work as yours.** You may add your own name for your own changes
@@ -37,7 +36,10 @@ These terms apply to this work and to every copy, modified version and work base
 
 Anyone who does not follow these terms loses the rights the GPL gives them (GPL-3.0 section 8).
 
-## A request (not a licence condition)
+## Requests (not licence conditions)
+
+When you share a copy or a link to one (a download page, a video description, a blog post, a shop listing),
+please put the credit and the link there too.
 
 If you show, review or install this firmware in a video, a stream or an article, please credit
 `DeskClock by apieceofrocket` and put the link above in the description. Thank you!
@@ -56,8 +58,7 @@ If you show, review or install this firmware in a video, a stream or an article,
    `https://github.com/apieceofrocket-cmd/DeskClock-Firmware` 를 바꾸지 말고 그대로 남겨야 합니다.
    - 이 NOTICE 파일 (모든 사본에 함께 배포)
    - 각 소스 파일 맨 위의 저작권 표시
-   - 배포하는 사본·수정본의 README, 릴리스 노트, 다운로드 페이지
-     (영상 설명란, 블로그, 쇼핑몰 등에 올린 재배포 다운로드 링크 포함)
+   - 배포하는 사본·수정본에 함께 들어 있는 README 등 문서
    - 프로그램이 저작권 표시를 보여 주는 화면(시계나 앱의 정보·크레딧·시작 화면)
 2. **자기 것처럼 내세우기 금지**: 고친 부분에 자기 이름을 덧붙이는 것은 괜찮지만
    (예: "NAME 수정, 원작 DeskClock by apieceofrocket"), 원작자 표시를 지우거나 바꾸거나 줄이거나 가려서는
@@ -67,5 +68,6 @@ If you show, review or install this firmware in a video, a stream or an article,
 
 이 조건을 지키지 않으면 GPL이 주는 권리를 잃습니다(GPL-3.0 제8조).
 
-**부탁 (라이선스 조건은 아님)**: 영상·방송·글에서 이 펌웨어를 소개하거나 설치해 보일 때는
+**부탁 (라이선스 조건은 아님)**: 사본이나 그 링크를 공유할 때(다운로드 페이지, 영상 설명란, 블로그, 쇼핑몰)는
+그곳에도 원작자 표시와 링크를 적어 주세요. 영상·방송·글에서 이 펌웨어를 소개하거나 설치해 보일 때는
 `DeskClock by apieceofrocket` 과 위 링크를 설명란에 적어 주세요.
