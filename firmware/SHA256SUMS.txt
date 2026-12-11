@@ -1,2 +1,2 @@
 9ccce7908b6e46fbbce5c2c421c72a074d90c3f4f5c274b793eb744d6c6deee5 *bridge_c3_supermini_v1.0.0.bin
-0bba6be26e1b7d5a8b249a40cd6f8a1bb764ac0d2e4e0564fdb4db411cdc6b82 *deskclock_c2_v1.0.0.bin
+c09158440c0f7e9de7f7cf0a086a9b91094ba4fd9dc2d72f7ebedc17df24af6c *deskclock_c2_v1.0.0.bin

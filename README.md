@@ -6,7 +6,7 @@ Custom firmware for the small 1.54" cube clock sold online as **"Smart Weather C
 (ESP32-C2 / ESP8684 chip, 240×240 screen). Once installed, the clock shows an animated robot face, the time, and
 what your phone is playing (it dances to the music), all over **Bluetooth**. No Wi-Fi, no cloud.
 
-![Screen layouts](docs/preview_layouts.png)
+![Screen layouts](docs/preview_layouts_en.png)
 
 You install it **once**, with either:
 
@@ -158,6 +158,9 @@ Unplug the C3, close the case, and power the clock from its USB-C.
 The clock appears as **`DeskClock`** over Bluetooth. It gets the time from your phone each time the phone
 connects. Until then it shows `--:--`.
 
+- **Language:** the clock's screen and the app are in English. To switch both to Korean, tap **한국어** at the top of
+  the app's first screen; the clock changes as soon as the app is connected to it. Without the app (iPhone basic
+  mode) the clock's screen stays in English.
 - **iPhone** works without the app: once paired, the clock shows the time and whatever any music or video app is
   playing. To pair, tap **DeskClock** in *Settings → Bluetooth* and confirm. Recent iOS versions often don't list
   it there. In that case, connect to **DeskClock** once from a free Bluetooth app such as *nRF Connect*, wait a few
@@ -170,7 +173,11 @@ connects. Until then it shows `--:--`.
   1. Download the APK in the phone's browser and tap *Open*.
   2. If Android warns about unknown apps, tap *Settings* → **Allow from this source** (Chrome or My Files), go back,
      tap *Install*.
-  3. If Play Protect calls it an unrecognised app, tap *More details* → **Install anyway**.
+  3. If it says the install is not recommended, tap **Install anyway**.
+  - **If it then says "App not installed"**, Google Play Protect blocked it: DeskClock uses notification access to read
+    what's playing, and Play Protect blocks such apps when they don't come from the store. Turn it off just for the
+    install: *Play Store* → profile picture → **Play Protect** → gear → turn off **Scan apps with Play Protect** →
+    install the APK again → turn it **back on** in the same place. The app stays installed.
   4. Open the app, allow the permissions (nearby devices, notifications), and tap DeskClock on the **Connect** tab.
      To show what is playing, turn on DeskClock under **Notification access** as the same tab explains.
   5. On the **Connect** tab, tap *Allow* under "Stay connected when the app is closed".
