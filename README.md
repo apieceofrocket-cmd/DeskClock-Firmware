@@ -241,6 +241,7 @@ Checksums are in `firmware/SHA256SUMS.txt`. The installer checks them before wri
 ```
 Start-Windows.bat           Windows launcher (double-click)
 start-mac-linux.sh          macOS / Linux launcher
+LICENSE                     MIT licence
 firmware/
   deskclock_c2_v1.0.0.bin          the clock firmware (ESP32-C2, write at 0x0)
   bridge_c3_supermini_v1.0.0.bin   bridge firmware for an ESP32-C3 SuperMini (write at 0x0)
@@ -251,10 +252,19 @@ docs/                       pictures, licences
 backups/                    created by the installer: your clock's original firmware
 ```
 
-## Licences
+## Licence and disclaimer
 
-The firmware is provided free of charge, as is, without any warranty.
-It's built with [ESP-IDF](https://github.com/espressif/esp-idf) (Apache-2.0), including NimBLE (Apache-2.0) and
+This project (the firmware, the bridge firmware, the installer and the Android app) is released under the
+[MIT License](LICENSE). The third-party parts listed below keep their own licences.
+
+This is an unofficial community project. It isn't affiliated with, endorsed by or connected to the clock's
+manufacturer, its sellers or AliExpress. Product names are used only to describe which device this works with.
+Modifying your clock may void its warranty and is done at your own risk. The software is provided free of charge,
+"as is", without warranty of any kind.
+
+The firmware is built with [ESP-IDF](https://github.com/espressif/esp-idf) (Apache-2.0), including NimBLE (Apache-2.0) and
 FreeRTOS (MIT), and contains the [Noto Sans KR](https://fonts.google.com/noto/specimen/Noto+Sans+KR) font
 (SIL Open Font License 1.1, see `docs/LICENSE-OFL.txt`). The installer uses
 [esptool](https://github.com/espressif/esptool) (GPL-2.0), which is downloaded separately and not included here.
+The Android app is built with [Flutter](https://flutter.dev) (BSD-3-Clause) and uses flutter_blue_plus 1.x,
+shared_preferences, http and record (BSD-3-Clause), and provider, geolocator and geocoding (MIT).

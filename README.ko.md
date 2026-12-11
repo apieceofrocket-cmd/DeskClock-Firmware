@@ -236,6 +236,7 @@ python -m esptool --chip esp32c3 -p 포트 write_flash 0x0 firmware/bridge_c3_su
 ```
 Start-Windows.bat           Windows 실행 파일 (더블클릭)
 start-mac-linux.sh          macOS / Linux 실행 파일
+LICENSE                     MIT 라이선스
 firmware/
   deskclock_c2_v1.0.0.bin          시계 펌웨어 (ESP32-C2, 0x0에 쓰기)
   bridge_c3_supermini_v1.0.0.bin   ESP32-C3 SuperMini용 브리지 펌웨어 (0x0에 쓰기)
@@ -246,10 +247,19 @@ docs/                       그림, 라이선스
 backups/                    설치 도구가 만드는 폴더: 내 시계의 원본 펌웨어
 ```
 
-## 라이선스
+## 라이선스와 면책 조항
 
-펌웨어는 무료로, 있는 그대로 제공되며 어떠한 보증도 하지 않습니다.
-[ESP-IDF](https://github.com/espressif/esp-idf)(Apache-2.0, NimBLE: Apache-2.0, FreeRTOS: MIT)로 만들었고
+이 프로젝트(시계 펌웨어, 브리지 펌웨어, 설치 도구, 안드로이드 앱)는 [MIT 라이선스](LICENSE)로 배포합니다.
+아래에 적은 외부 구성 요소는 각자의 라이선스를 따릅니다.
+
+이 프로젝트는 비공식 개인 프로젝트이며, 시계 제조사·판매자·AliExpress와 아무 관련이 없고 그들의 승인을 받지
+않았습니다. 제품 이름은 어떤 기기에 쓰는지 설명하려고만 사용합니다. 기기를 개조하면 보증을 받지 못할 수 있으며,
+그로 인한 고장이나 문제의 책임은 사용자 본인에게 있습니다. 소프트웨어는 무료로, 어떠한 보증 없이 "있는 그대로"
+제공됩니다.
+
+펌웨어는 [ESP-IDF](https://github.com/espressif/esp-idf)(Apache-2.0, NimBLE: Apache-2.0, FreeRTOS: MIT)로 만들었고
 [Noto Sans KR](https://fonts.google.com/noto/specimen/Noto+Sans+KR) 글꼴(SIL Open Font License 1.1,
 `docs/LICENSE-OFL.txt`)이 들어 있습니다. 설치 도구가 쓰는 [esptool](https://github.com/espressif/esptool)(GPL-2.0)은
 따로 내려받으며 이 패키지에는 들어 있지 않습니다.
+안드로이드 앱은 [Flutter](https://flutter.dev)(BSD-3-Clause)로 만들었고 flutter_blue_plus 1.x, shared_preferences,
+http, record(BSD-3-Clause)와 provider, geolocator, geocoding(MIT)을 사용합니다.
