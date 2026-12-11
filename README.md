@@ -1,5 +1,7 @@
 # DeskClock firmware for the "Smart Weather Clock" cube (ESP32-C2)
 
+**by [apieceofrocket](https://github.com/apieceofrocket-cmd)** · open source under GPL-3.0 · if you share or modify it, keep the credit `DeskClock by apieceofrocket` ([NOTICE](NOTICE.md))
+
 **English** | [한국어](README.ko.md)
 
 Custom firmware for the small 1.54" cube clock sold online as **"Smart Weather Clock"** or "desktop weather station"
@@ -22,7 +24,8 @@ checks it's the right hardware, and writes the firmware.
 ## ⚠️ Read this first
 
 - **Make a backup.** The installer saves the clock's original firmware before writing anything (about 10 minutes).
-  Keep that file: it's the only way back to the original firmware.
+  Keep that file: it's the only way back to the original firmware. It's the manufacturer's software, so keep
+  it to yourself (don't upload or share it).
 - **Check your hardware.** This firmware is for the board with the **ESP32-C2 (ESP8684)** chip and a 6-pad header
   labelled **`G 9 E 3V3 TX RX`**. The installer stops if it finds a different chip or flash size. Sellers sometimes
   change the board inside, though. If the screen stays black after installing, your board is wired differently:
@@ -247,14 +250,32 @@ firmware/
   SHA256SUMS.txt
 tool/flash.py               the installer (plain Python, you can read it)
 tool/requirements.txt       esptool 4.14.0, pyserial
-docs/                       pictures, licences
+docs/                       pictures, font licence
+source/                     full source code of both firmwares (see source/README.md)
+LICENSE                     GPL-3.0
+NOTICE.md                   author credit and the additional terms (keep it in every copy)
+THIRD_PARTY_NOTICES.md      ESP-IDF, NimBLE, FreeRTOS, Noto Sans KR, esptool
 backups/                    created by the installer: your clock's original firmware
 ```
 
-## Licences
+## Licence and credit
 
-The firmware is provided free of charge, as is, without any warranty.
-It's built with [ESP-IDF](https://github.com/espressif/esp-idf) (Apache-2.0), including NimBLE (Apache-2.0) and
-FreeRTOS (MIT), and contains the [Noto Sans KR](https://fonts.google.com/noto/specimen/Noto+Sans+KR) font
-(SIL Open Font License 1.1, see `docs/LICENSE-OFL.txt`). The installer uses
-[esptool](https://github.com/espressif/esptool) (GPL-2.0), which is downloaded separately and not included here.
+**DeskClock by apieceofrocket.** Copyright (C) 2026 apieceofrocket.
+
+DeskClock is open source under the [GNU GPL 3.0](LICENSE) (GPL-3.0-only), with additional terms in
+[NOTICE.md](NOTICE.md). In short:
+
+- You may use, study, change and share it, also in modified form, as long as your version stays under the same
+  licence and comes with its source code.
+- **Keep the credit.** Every copy and modified version must keep `DeskClock by apieceofrocket` and the link to
+  this repository: in `NOTICE.md`, in the source file headers, and on the page or in the description where you
+  share it. You can add your own name for your changes, but you can't remove the original credit or present the
+  work as yours.
+- If you show it in a video, please put the credit and the link in the description.
+
+It is provided free of charge, as is, without any warranty. Third-party parts (ESP-IDF, NimBLE, FreeRTOS,
+Noto Sans KR, esptool) keep their own licences: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+This repository contains none of the clock's original firmware.
+
+"Smart Weather Clock" and similar names only identify the hardware this works on. This project is not affiliated
+with, made or endorsed by the clock's manufacturer or seller.

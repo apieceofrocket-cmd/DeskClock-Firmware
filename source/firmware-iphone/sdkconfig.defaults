@@ -1,0 +1,56 @@
+CONFIG_IDF_TARGET="esp32c2"
+
+# The clock board uses a 26 MHz crystal (ESP32-C2 / ESP8684)
+CONFIG_XTAL_FREQ_26=y
+
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_120=y
+
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=4096
+
+# Bluetooth LE (NimBLE): iPhone (Apple Media Service, Current Time Service) and the PC / Android
+# apps (the clock's own service). Two devices at once = MEDIA_SOURCES in main/media.h.
+CONFIG_BT_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLED=y
+CONFIG_BT_NIMBLE_MAX_CONNECTIONS=2
+CONFIG_BT_NIMBLE_NVS_PERSIST=y
+CONFIG_BT_NIMBLE_ATT_PREFERRED_MTU=247
+CONFIG_BT_NIMBLE_SVC_GAP_DEVICE_NAME="DeskClock"
+
+# Scanning is not needed (saves RAM). Keep the central role: NimBLE ties GATT-client discovery to it.
+CONFIG_BT_NIMBLE_ROLE_OBSERVER=n
+
+# No Wi-Fi in this firmware: updates go over USB.
+# Size first: Bluetooth and the system are built small; main/ (face, screen, font, the hot code) is
+# still built with -O2 in main/CMakeLists.txt so the animation keeps its speed.
+CONFIG_COMPILER_OPTIMIZATION_SIZE=y
+# Assertions still run; only their file/line text is left out.
+CONFIG_COMPILER_OPTIMIZATION_ASSERTIONS_SILENT=y
+# Error names ("ESP_ERR_NO_MEM") print as numbers instead.
+CONFIG_ESP_ERR_TO_NAME_LOOKUP=n
+
+# Logs: the system's and Bluetooth's chatty info lines are left out of the build (warnings and
+# errors stay). The clock's own info logs (main/) are kept: see main/CMakeLists.txt and app_main.
+CONFIG_LOG_DEFAULT_LEVEL_WARN=y
+CONFIG_LOG_MAXIMUM_EQUALS_DEFAULT=y
+CONFIG_BT_NIMBLE_LOG_LEVEL_WARNING=y
+
+# Not used: no files, select() or terminal settings
+CONFIG_VFS_SUPPORT_DIR=n
+CONFIG_VFS_SUPPORT_SELECT=n
+CONFIG_VFS_SUPPORT_TERMIOS=n
+
+# RAM: keep code in flash instead of IRAM (on the C2, IRAM and heap share the same RAM). None of
+# these are called while flash is busy (no IRAM-safe interrupts here); an interrupt that comes in
+# during a flash write (saving settings) simply waits for it to finish.
+CONFIG_SPI_MASTER_ISR_IN_IRAM=n
+CONFIG_LIBC_LOCKS_PLACE_IN_IRAM=n
+CONFIG_HEAP_PLACE_FUNCTION_INTO_FLASH=y
+CONFIG_ESP_EVENT_POST_FROM_IRAM_ISR=n
+CONFIG_FREERTOS_PLACE_FUNCTIONS_INTO_FLASH=y
+CONFIG_RINGBUF_PLACE_FUNCTIONS_INTO_FLASH=y
+CONFIG_BT_CTRL_RUN_IN_FLASH_ONLY=y

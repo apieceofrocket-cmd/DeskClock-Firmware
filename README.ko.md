@@ -1,5 +1,7 @@
 # "Smart Weather Clock" 큐브 시계(ESP32-C2)용 DeskClock 펌웨어
 
+**by [apieceofrocket](https://github.com/apieceofrocket-cmd)** · GPL-3.0 오픈소스 · 공유하거나 고칠 때는 `DeskClock by apieceofrocket` 표시를 남겨 주세요 ([NOTICE](NOTICE.md))
+
 [English](README.md) | **한국어**
 
 알리익스프레스 등에서 **"Smart Weather Clock"**, "탁상 날씨 시계"로 파는 1.54인치 큐브 시계(ESP32-C2 / ESP8684 칩,
@@ -22,7 +24,8 @@ ESP-IDF, 아두이노, 프로그래밍은 필요 없습니다. 설치 도구(파
 ## ⚠️ 먼저 읽어 주세요
 
 - **꼭 백업하세요.** 설치 도구는 쓰기 전에 시계의 원래 펌웨어를 파일로 저장합니다(약 10분). 이 파일은 원래
-  펌웨어로 돌아가는 유일한 방법이니 잘 보관하세요.
+  펌웨어로 돌아가는 유일한 방법이니 잘 보관하세요. 제조사의 소프트웨어이므로 혼자만 보관하고 인터넷에 올리거나
+  남에게 주지 마세요.
 - **하드웨어를 확인하세요.** 이 펌웨어는 **ESP32-C2(ESP8684)** 칩이 있고 기판에 **`G 9 E 3V3 TX RX`** 6핀 패드가
   있는 버전용입니다. 칩이나 플래시 용량이 다르면 설치 도구가 쓰기 전에 멈춥니다. 다만 판매자가 같은 제품명으로
   다른 기판을 넣는 경우가 있습니다. 설치 후 화면이 계속 까맣다면 배선이 다른 기판이니 백업을 복원하세요
@@ -242,14 +245,31 @@ firmware/
   SHA256SUMS.txt
 tool/flash.py               설치 도구 (일반 파이썬 코드, 직접 열어 볼 수 있음)
 tool/requirements.txt       esptool 4.14.0, pyserial
-docs/                       그림, 라이선스
+docs/                       그림, 글꼴 라이선스
+source/                     두 펌웨어의 전체 소스 코드 (source/README.md 참고)
+LICENSE                     GPL-3.0
+NOTICE.md                   원작자 표시와 추가 조건 (모든 사본에 함께 두어야 함)
+THIRD_PARTY_NOTICES.md      ESP-IDF, NimBLE, FreeRTOS, Noto Sans KR, esptool
 backups/                    설치 도구가 만드는 폴더: 내 시계의 원본 펌웨어
 ```
 
-## 라이선스
+## 라이선스와 원작자 표시
 
-펌웨어는 무료로, 있는 그대로 제공되며 어떠한 보증도 하지 않습니다.
-[ESP-IDF](https://github.com/espressif/esp-idf)(Apache-2.0, NimBLE: Apache-2.0, FreeRTOS: MIT)로 만들었고
-[Noto Sans KR](https://fonts.google.com/noto/specimen/Noto+Sans+KR) 글꼴(SIL Open Font License 1.1,
-`docs/LICENSE-OFL.txt`)이 들어 있습니다. 설치 도구가 쓰는 [esptool](https://github.com/espressif/esptool)(GPL-2.0)은
-따로 내려받으며 이 패키지에는 들어 있지 않습니다.
+**DeskClock by apieceofrocket.** Copyright (C) 2026 apieceofrocket.
+
+DeskClock은 [GNU GPL 3.0](LICENSE)(GPL-3.0-only) 오픈소스이며, [NOTICE.md](NOTICE.md)의 추가 조건이 붙습니다.
+요약하면:
+
+- 누구나 쓰고, 뜯어보고, 고치고, 다시 배포할 수 있습니다. 단, 고친 버전도 같은 라이선스로 소스 코드와 함께
+  배포해야 합니다.
+- **원작자 표시를 남겨야 합니다.** 모든 사본과 수정본에 `DeskClock by apieceofrocket` 과 이 저장소 링크를
+  `NOTICE.md`, 소스 파일 머리말, 그리고 배포하는 페이지나 설명란에 그대로 남겨야 합니다. 고친 부분에 자기 이름을
+  덧붙일 수는 있지만, 원작자 표시를 지우거나 자기가 만든 것처럼 내세울 수는 없습니다.
+- 영상에서 소개할 때는 설명란에 원작자 표시와 링크를 적어 주세요.
+
+무료로, 있는 그대로 제공되며 어떠한 보증도 하지 않습니다. 함께 쓰인 외부 소프트웨어(ESP-IDF, NimBLE, FreeRTOS,
+Noto Sans KR, esptool)는 각자의 라이선스를 따릅니다: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+이 저장소에는 시계의 원본(순정) 펌웨어가 전혀 들어 있지 않습니다.
+
+"Smart Weather Clock" 등의 이름은 호환되는 하드웨어를 가리키기 위해서만 씁니다. 이 프로젝트는 시계의
+제조사·판매자와 관계가 없고, 그들이 만들거나 보증한 것이 아닙니다.

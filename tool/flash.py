@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
+# DeskClock by apieceofrocket - https://github.com/apieceofrocket-cmd/DeskClock-Firmware
+# Copyright (C) 2026 apieceofrocket. GPL-3.0 with additional terms (NOTICE.md):
+# this attribution must be kept unchanged in every copy and modified version.
+
 """DeskClock firmware installer for the ESP32-C2 "Smart Weather Clock" cube.
 
 Run it through the launcher next to this folder (Start-Windows.bat / start-mac-linux.sh),

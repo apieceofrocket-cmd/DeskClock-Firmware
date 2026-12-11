@@ -1,4 +1,8 @@
 @echo off
+REM SPDX-License-Identifier: GPL-3.0-only
+REM DeskClock by apieceofrocket - https://github.com/apieceofrocket-cmd/DeskClock-Firmware
+REM Copyright (C) 2026 apieceofrocket. GPL-3.0 with additional terms (NOTICE.md):
+REM this attribution must be kept unchanged in every copy and modified version.
 rem DeskClock firmware installer - Windows launcher. Double-click this file.
 setlocal
 cd /d "%~dp0"

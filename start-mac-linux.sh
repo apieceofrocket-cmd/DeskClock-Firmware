@@ -1,4 +1,9 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+# DeskClock by apieceofrocket - https://github.com/apieceofrocket-cmd/DeskClock-Firmware
+# Copyright (C) 2026 apieceofrocket. GPL-3.0 with additional terms (NOTICE.md):
+# this attribution must be kept unchanged in every copy and modified version.
+
 # DeskClock firmware installer - macOS / Linux launcher.
 # Run in a terminal:  sh start-mac-linux.sh
 cd "$(dirname "$0")" || exit 1

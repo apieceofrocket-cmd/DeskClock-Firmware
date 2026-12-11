@@ -1,0 +1,9 @@
+# DeskClock (Bluetooth, the product). Installed over USB / at the factory: no over-the-air updates,
+# so there is one app slot, as big as the old two together. Same addresses as before for the app
+# (0x10000) and the font pack (0x250000); ../partitions.csv is the Wi-Fi firmware's (two slots).
+# Name,   Type, SubType, Offset,   Size
+nvs,      data, nvs,     0x9000,   0x4000
+otadata,  data, ota,     0xd000,   0x2000
+phy_init, data, phy,     0xf000,   0x1000
+ota_0,    app,  ota_0,   0x10000,  0x240000
+font,     data, 0x40,    0x250000, 0x1B0000
